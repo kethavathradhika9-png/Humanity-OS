@@ -1,0 +1,6 @@
+{
+  "name": "HUMANITY OS",
+  "description": "Your Potential Deserves a Path. A free global human potential and problem-solving intelligence platform powered by the Human Potential Graph.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
