@@ -1,11 +1,30 @@
-<div align="center">
+ HUMANITY OS
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Your Potential Deserves a Path
 
-  <h1>Built with AI Studio</h2>
+Humanity OS is a free platform designed to connect people, skills, ideas, resources, and opportunities to transform human potential into real-world impact.
+ Vision
+To make opportunities accessible to everyone and help people turn their potential into meaningful progress.
+✨ Key Features
+- 🌐 Opportunity Discovery — Discover opportunities to grow and develop.
+- 🤝 Human Connection — Connect people, skills, and ideas.
+- 💡 Problem Solving — Encourage innovative solutions to meaningful problems.
+- 🌱 Potential Graph — Explore connections between skills, ideas, and opportunities.
+- 🆓 Free Access — A platform focused on accessible opportunities.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+🛠️ Built With
+- Google AI Studio
+- Gemini AI
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+🎯 Mission
 
-</div>
+To create a world where everyone can discover opportunities, connect with others, and transform their potential into meaningful impact.
+
+👩‍💻 Project
+
+Humanity OS
+Developed as an AI-powered platform for human potential and opportunity discovery.
+
+📄 License
+
+License information will be added as the project evolves.
